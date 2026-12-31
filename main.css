@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: 'Instrument Sans', sans-serif;
+    background-color: #add8e0;
+    color: black;
+}
+
+.navbar {
+    background-color: white;
+    margin-top: 25px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar h2 {
+    font-weight: 600;
+    margin-left: 15px;
+    font-size: 20px;
+}
+
+.pages a {
+    text-decoration: none;
+    color: black;
+    margin-left: 5px;
+    margin-right: 15px;
+    font-size: 15px;
+}
+
+#login, #signup {
+    width: 100px;
+    height: 40px;
+    font-size: 15px;
+    padding: 10px;
+}
+
+#login {
+    background-color: white;
+    border: 1px solid black;
+    color: black;
+}
+
+#signup {
+    border: none;
+    margin-left: 15px;
+    margin-right: 15px;
+    background-color: black;
+    color: white;
+}
+
+.home {
+    margin: 75px 13% 60px;
+}
+
+.home h1 {
+    font-weight: 500;
+    font-size: 42px;
+}
+
+.home p {
+    font-size: 16px;
+    max-width: 450px;
+    line-height: 1.4;
+}
+
+.about {
+    background-color: white;
+    margin: 0 6%;
+    padding: 30px 7%;
+}
+
+.about h2 {
+    text-align: center;
+    font-size: 25px;
+}
+
+.about p {
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.about hr {
+    margin: 30px -8%;
+    border: none;
+    border-top: 1px solid lightgray;
+}
+
+.contact {
+    text-align: center;
+    padding: 5px 0 45px;
+}
+
+.contact p {
+    margin: 5px;
+}
